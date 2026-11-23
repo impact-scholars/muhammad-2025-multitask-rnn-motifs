@@ -1,0 +1,55 @@
+version: 1
+
+# Converted from Zenodo record 15126465 (https://zenodo.org/records/15126465).
+project:
+  id: isp-muhammad-2025-multitask-rnn-motifs
+  title: "Dynamical Similarity in Multitasking RNNs: Identifying Shared Motifs Across Task Periods"
+  doi: 10.5281/zenodo.15126465
+  date: 2025-04-28
+  authors:
+  - name:
+      given: "Rabia"
+      family: "Muhammad"
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Seidi Yonamine"
+      family: "Yamauti"
+    orcid: 0000-0001-7228-7408
+    affiliations:
+    - "Neurology and Neurosciences Department, Federal University of Sao Paulo, Sao Paulo, Brazil"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Akanksha"
+      family: "Gupta"
+    orcid: 0009-0006-3602-1593
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Moein"
+      family: "Khajehnejad"
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  keywords:
+  - "Dynamical Motifs"
+  - "Dynamic Similarity Analysis"
+  - "Multi-tasking Recurrent Neural Networks"
+  - "Dynamic Mode Decomposition"
+  github: https://github.com/impact-scholars/muhammad-2025-multitask-rnn-motifs
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/5JYxLPJxmSQ?feature=shared
+  - file: "ISP2025-Multitask-RNN-Motifs-code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/5JYxLPJxmSQ?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
