@@ -14,6 +14,10 @@ acknowledgements: |
   This work was supported by Neuromatch Academy through the Impact Scholars Program. We thank all members of our project group for their contributions, especially those involved in the early stages of the project.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126465>.
+:::
+
 # Introduction
 
 Biological networks exhibit flexibility, enabling them to adapt and perform efficiently across a wide range of tasks. It has been shown in a multitasking recurrent neural network (RNN) that this flexibility might arise due to sharing and repurposing dynamical motifs such as fixed points and attractors across tasks with similar demands [@driscoll2024].
